@@ -1,0 +1,10 @@
+# Certifying the wiring of shuffled Bell pairs
+
+> At fixed acceptance a, error exp(−t) for 1 ≪ t ≪ √n requires asymptotic local dimension n√t/ln(1/a), while zero error needs n²/[2 ln(1/a)], both attainable with one classical message.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — Why is a tiny error different from zero error?
+- [Learning route](learning/README.md) — How much do two wirings overlap?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
