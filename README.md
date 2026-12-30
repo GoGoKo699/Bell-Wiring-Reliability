@@ -22,6 +22,12 @@ Run `python3 verification/check.py` with NumPy. Directly constructed permutation
 
 [Sources and connections](references/README.md) · [How to check the calculation](verification/README.md)
 
+## Certifying uncalibrated Bell wiring
+
+With fixed unknown port rotations and zero tolerance for wrong wirings, optimal acceptance is the probability of no repeated spin and multiplicity label. For two pairs and two shots it is 3/8.
+
+[Derivation](science/fixed-frame-wiring.md) · [Quantum-Hidden-Source-Pairing](https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
