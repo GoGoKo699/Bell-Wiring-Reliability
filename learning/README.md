@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Compare the reliability law with the mandatory-answer normal limit.
 
+**Application.** Use the alternating vector of each permutation Gram matrix to bound the whole filter. Compare the product with direct label matching. [Check the argument](../science/fixed-frame-wiring.md).
+
 [Return to the result](../README.md)
+
+## Certifying uncalibrated Bell wiring
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, §§2.3 and 7.1–7.2. Use the alternating vector of each permutation Gram matrix to bound the whole filter. Compare the product with direct label matching. Then follow the [joint argument](../science/fixed-frame-wiring.md).
