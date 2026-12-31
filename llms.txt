@@ -8,3 +8,8 @@
 - [Related work](references/README.md)
 - [Reproduction](verification/README.md)
 - [Code](verification/check.py)
+
+## When a tiny error allowance still saves dimension
+
+- [Argument and assumptions](science/rare-columns.md) — For required error exp(−γ n ln n) at fixed acceptance a, the least Bell dimension is asymptotic to n² min(γ²,1)/(2 ln(1/a)), even with one classical message.
+- [Finite example](verification/check_rare_columns.py) — Enumerates partitions and computes hooks directly. The finite identities fix the content sign and probability normalization, without extrapolating the tail.

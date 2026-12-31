@@ -28,6 +28,12 @@ With fixed unknown port rotations and zero tolerance for wrong wirings, optimal 
 
 [Derivation](science/fixed-frame-wiring.md) · [Quantum-Hidden-Source-Pairing](https://github.com/GoGoKo699/Quantum-Hidden-Source-Pairing)
 
+## When a tiny error allowance still saves dimension
+
+For required error exp(−γ n ln n) at fixed acceptance a, the least Bell dimension is asymptotic to n² min(γ²,1)/(2 ln(1/a)), even with one classical message.
+
+[Proof and scope](science/rare-columns.md) · [Reproduce the calculation](verification/README.md#rare-columns)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

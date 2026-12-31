@@ -149,3 +149,7 @@ Random independent phases per block remove off-diagonal blocks upon averaging. U
 [Bagan et al.](https://arxiv.org/abs/1206.4145) give a general inconclusive-filter framework. [Unitary-process discrimination with an error margin](https://arxiv.org/abs/0912.2610) allows an optimized input in its quantum color-coding example. Such a probe can achieve certainty at d=n, while fixed Bell pairs there permit zero-error acceptance only $`n!/n^n`$. The earlier [mandatory-answer wiring analysis](https://github.com/GoGoKo699/Bell-Pair-Wiring-Recovery) gives a normal limit on the scale d proportional to n. A fixed nonzero rejection rate changes the relevant calculation to the rare tail of the spectrum. The result here assumes ideal pairs and a fixed acceptance strictly inside the unit interval. It does not claim general exponential-rate asymptotics beyond the stated range of t.
 
 [Overview](../README.md) · [Learning route](../learning/README.md) · [Check the examples](../verification/check.py)
+
+## When a tiny error allowance still saves dimension
+
+For required error exp(−γ n ln n) at fixed acceptance a, the least Bell dimension is asymptotic to n² min(γ²,1)/(2 ln(1/a)), even with one classical message. See the [derivation and assumptions](rare-columns.md).
