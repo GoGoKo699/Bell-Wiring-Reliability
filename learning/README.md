@@ -85,3 +85,9 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 ## Certifying uncalibrated Bell wiring
 
 Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, §§2.3 and 7.1–7.2. Use the alternating vector of each permutation Gram matrix to bound the whole filter. Compare the product with direct label matching. Then follow the [joint argument](../science/fixed-frame-wiring.md).
+
+## When a tiny error allowance still saves dimension
+
+At the same total number of cells, compare one long column with two columns of half its height. Which one lowers the Gram eigenvalue further?
+
+[Starting result](../science/result.md) · [Solution](../science/rare-columns.md) · [Finite example](../verification/check_rare_columns.py)
